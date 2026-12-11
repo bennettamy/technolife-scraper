@@ -1,0 +1,31 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# PyCharm
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Scrapy output files
+*.json
+*.jsonl
+*.csv
+*.jl
+*.xml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
